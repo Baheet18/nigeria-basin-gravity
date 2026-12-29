@@ -1,0 +1,11 @@
+key,area,group,centre_lon,centre_lat,half_width_deg,n_cells,bouguer_median_mGal,bouguer_minus_nigeria_median_mGal,isostatic_median_mGal,isostatic_minus_nigeria_median_mGal,elevation_median_m
+sokoto,Sokoto Basin (Sokoto area),basin,5.2,12.9,0.25,225,68.2,-18.3,-21.5,-26.8,291.0
+chad,Chad Basin (Nigerian side),basin,13.0,12.5,0.25,225,72.3,-14.2,-7.5,-12.7,300.0
+bida,Bida Basin (Bida area),basin,6.0,9.1,0.25,225,94.7,8.2,-12.2,-17.5,111.0
+upper_benue,Upper Benue Trough,basin,11.0,10.0,0.25,225,70.3,-16.3,-4.7,-10.0,439.0
+middle_benue,Middle Benue Trough (Makurdi),basin,8.6,7.75,0.25,240,108.6,22.0,3.1,-2.2,110.0
+anambra,Anambra Basin,basin,7.0,6.3,0.25,225,130.0,43.5,11.2,5.9,58.0
+niger_delta,Niger Delta,basin,6.0,5.6,0.25,225,89.7,3.2,-44.0,-49.2,17.0
+sw_basement,SW basement (Ibadan area),basement,3.9,7.6,0.25,225,142.2,55.6,29.9,24.6,231.0
+n_central_basement,N-central basement,basement,7.6,10.6,0.25,225,69.3,-17.3,11.1,5.8,632.0
+jos,Jos Plateau,basement,8.9,9.8,0.25,225,51.8,-34.8,17.2,11.9,1192.0
